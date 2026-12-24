@@ -131,6 +131,7 @@ Yet, we still recommend you use high-level programming languages to make your co
 | [near-sign-verify](https://github.com/elliotBraem/near-sign-verify) | Create and validate NEP-413 signed messages for API authentication |
 | [better-near-auth](https://github.com/elliotBraem/better-near-auth) | Sign in with NEAR (SIWN) plugin for Better Auth framework |
 | [Privy Social Login](https://docs.near.org/web3-apps/concepts/web-login#privy-social-login) | Social login integration for NEAR apps via Privy |
+| [Fluid](https://fluidwallet.dpdns.org) | Open-source, non-custodial, seed-phrase-only multi-chain wallet with cross-chain swaps (incl. NEAR) and Lightning; legally-minimal-KYC ramps |
 
 ---
 
