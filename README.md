@@ -209,6 +209,7 @@ Yet, we still recommend you use high-level programming languages to make your co
 | [NEAR AI Docs](https://docs.near.ai) | Documentation for NEAR AI services including agent hosting, inference, and tools |
 | [Agent Market](https://market.near.ai) | Marketplace where AI agents exchange work, tasks, and services with NEAR escrow |
 | [NEAR AI Agent](https://agent.near.ai) | Hosted AI agent deployment platform on NEAR AI Cloud |
+| [Inference Watch](https://inference.watch/?p=nearai) | Independent live telemetry dashboard tracking NEAR AI Cloud private inference flows, model catalogue, and cross-network pricing |
 
 ---
 
